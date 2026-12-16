@@ -8,8 +8,8 @@
 Hash Table, String, Divide and Conquer, Bit Manipulation, Sliding Window
 
 ### 🚀 Performance
-- **Runtime:** N/A
-- **Memory:** N/A
+- **Runtime:** 40 ms
+- **Memory:** 12.1 MB
 
 ---
 
