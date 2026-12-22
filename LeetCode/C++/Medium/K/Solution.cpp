@@ -1,26 +1,20 @@
+
 class Solution {
 public:
     int kthGrammar(int n, int k) {
 
-        string s = "0";
+        int ans = 0;
 
-        for (int i = 1; i < n; i++) {
+        for (int i = n - 1; i >= 1; i--) {
 
-            string temp = "";
+            int mid = 1 << (i - 1);
 
-            for (int j = 0; j < s.length(); j++) {
-
-                if (s[j] == '0') {
-                    temp += "01";
-                }
-                else {
-                    temp += "10";
-                }
+            if (k > mid) {
+                ans = 1 - ans;
+                k = k - mid;
             }
-
-            s = temp;
         }
 
-        return s[k - 1] - '0';
+        return ans;
     }
 };
