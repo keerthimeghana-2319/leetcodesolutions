@@ -8,8 +8,8 @@
 Array, Math, Recursion, Queue, Simulation
 
 ### 🚀 Performance
-- **Runtime:** 26 ms
-- **Memory:** 26.3 MB
+- **Runtime:** 2 ms
+- **Memory:** 8.4 MB
 
 ---
 

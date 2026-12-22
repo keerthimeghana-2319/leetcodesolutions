@@ -1,23 +1,17 @@
 class Solution {
 public:
     int findTheWinner(int n, int k) {
-
-        queue<int> q;
-
+        vector<int> v;
         for (int i = 1; i <= n; i++) {
-            q.push(i);
+            v.push_back(i);
         }
+        int index = 0;
+        while (v.size() > 1) {
 
-        while (q.size() > 1) {
+            index = (index + k - 1) % v.size();
 
-            for (int i = 1; i < k; i++) {
-                q.push(q.front());
-                q.pop();
-            }
-
-            q.pop();
+            v.erase(v.begin() + index);
         }
-
-        return q.front();
+        return v[0];
     }
 };
